@@ -1,0 +1,85 @@
+header {
+  position: relative;
+  padding: 20px;
+  text-align: center;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+   justify-content: space-between; /* distribui esquerda, centro, direita */
+  /* coloca no centro o titulo */
+}
+
+.foto{
+    
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo{
+    
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+   
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(209, 209, 209);
+    
+}
+
+.links {
+    display: flex;
+    gap: 20px; /* espaço entre os links */
+    align-items: center;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+}
+
+main {
+    text-align: center;
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+main h3 {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+main p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.imagens-github {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.img-github {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    border-radius: 10px;
+}

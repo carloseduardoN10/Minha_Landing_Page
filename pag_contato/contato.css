@@ -1,0 +1,157 @@
+header {
+  position: relative;
+  padding: 20px;
+  text-align: center;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+   justify-content: space-between; /* distribui esquerda, centro, direita */
+  /* coloca no centro o titulo */
+}
+
+.foto{
+    
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo{
+    
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+   
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(209, 209, 209);
+    
+}
+
+.links {
+    display: flex;
+    gap: 20px; /* espaço entre os links */
+    align-items: center;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.formulario-container {
+    background: white;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-container h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group input[type="email"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-group button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar {
+    background-color: #27ae60;
+    color: white;
+    margin-right: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #22944f;
+}
+
+.btn-limpar {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.btn-limpar:hover {
+    background-color: #7f8c8d;
+}

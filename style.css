@@ -1,0 +1,79 @@
+header {
+  position: relative;
+  padding: 20px;
+  text-align: center;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+   justify-content: space-between; /* distribui esquerda, centro, direita */
+  /* coloca no centro o titulo */
+}
+
+.foto{
+    
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo{
+    
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+   
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(209, 209, 209);
+    
+}
+
+.links {
+    display: flex;
+    gap: 20px; /* espaço entre os links */
+    align-items: center;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+}
+
+.topicos-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 40px;
+  padding: 40px 20px;
+}
+
+.topico-cell {
+  background: white;
+  padding: 100px 80px;
+  text-align: center;
+  min-height: 300px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.topico-cell:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.topico-cell h3 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  color: #000985;
+}
+
+.topico-cell p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000000;
+}
